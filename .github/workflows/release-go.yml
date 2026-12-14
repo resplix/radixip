@@ -65,7 +65,7 @@ jobs:
           MODULE_DIR: ${{ matrix.module }}
 
   publish:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.repository == 'Mwangi-Derrick/radixip'
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.repository == 'resplix/radixip'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:

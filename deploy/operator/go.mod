@@ -1,4 +1,4 @@
-module github.com/Mwangi-Derrick/radixip/deploy/operator
+module github.com/resplix/radixip/deploy/operator
 
 go 1.27.2
 

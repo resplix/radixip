@@ -1,3 +1,3 @@
-module github.com/Mwangi-Derrick/radixip/cmd/bench-parser
+module github.com/resplix/radixip/cmd/bench-parser
 
 go 1.27.2

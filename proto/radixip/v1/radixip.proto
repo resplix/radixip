@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package radixip.v1;
 
-option go_package = "github.com/Mwangi-Derrick/radixip/proto/radixip/v1;radixipv1";
+option go_package = "github.com/resplix/radixip/proto/radixip/v1;radixipv1";
 
 // Metadata stores payload string and optional attributes map for a prefix.
 message Metadata {

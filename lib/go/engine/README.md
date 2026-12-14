@@ -5,7 +5,7 @@ The Go implementation of RadixIP focuses on extreme performance, clocking in at 
 ## Installation
 
 ```bash
-go get github.com/Mwangi-Derrick/radixip/lib/go
+go get github.com/resplix/radixip/lib/go
 ```
 
 ## Basic Usage (Data Plane / Caching Engine)
@@ -18,7 +18,7 @@ package main
 import (
 	"fmt"
 	"net"
-	"github.com/Mwangi-Derrick/radixip/lib/go"
+	"github.com/resplix/radixip/lib/go"
 )
 
 func main() {
@@ -43,7 +43,7 @@ func main() {
 The Hybrid Engine connects a Control Plane (for fast concurrent writes) and a Data Plane (for sub-microsecond reads), syncing state instantly across all instances using Redis Pub/Sub.
 
 ```go
-import "github.com/Mwangi-Derrick/radixip/lib/go"
+import "github.com/resplix/radixip/lib/go"
 
 func main() {
 	// Initialize with Default Config (connects to Redis at localhost:6379)

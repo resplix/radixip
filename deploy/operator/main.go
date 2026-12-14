@@ -16,8 +16,8 @@ import (
 	"sigs.k8s.io/controller-runtime/pkg/log/zap"
 	metricsserver "sigs.k8s.io/controller-runtime/pkg/metrics/server"
 
-	radixipv1alpha1 "github.com/Mwangi-Derrick/radixip/deploy/operator/api/v1alpha1"
-	"github.com/Mwangi-Derrick/radixip/deploy/operator/controllers"
+	radixipv1alpha1 "github.com/resplix/radixip/deploy/operator/api/v1alpha1"
+	"github.com/resplix/radixip/deploy/operator/controllers"
 )
 
 var (

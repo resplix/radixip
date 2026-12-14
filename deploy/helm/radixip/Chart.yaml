@@ -18,13 +18,13 @@ keywords:
   - redis
   - radixip
 
-home: https://github.com/Mwangi-Derrick/radixip
+home: https://github.com/resplix/radixip
 sources:
-  - https://github.com/Mwangi-Derrick/radixip
+  - https://github.com/resplix/radixip
 
 maintainers:
   - name: Derrick Mwangi
-    url: https://github.com/Mwangi-Derrick
+    url: https://github.com/resplix
 
 dependencies:
   - name: redis

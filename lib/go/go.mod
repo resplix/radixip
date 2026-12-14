@@ -1,3 +1,3 @@
-module github.com/Mwangi-Derrick/radixip/lib/go
+module github.com/resplix/radixip/lib/go
 
 go 1.27.2

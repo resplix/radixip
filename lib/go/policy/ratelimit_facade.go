@@ -3,8 +3,8 @@ package policy
 import (
 	"time"
 
-	"github.com/Mwangi-Derrick/radixip/lib/go/config"
-	"github.com/Mwangi-Derrick/radixip/lib/go/policy/ratelimit"
+	"github.com/resplix/radixip/lib/go/config"
+	"github.com/resplix/radixip/lib/go/policy/ratelimit"
 )
 
 // RateLimiter is the common interface for configured limiter algorithms.

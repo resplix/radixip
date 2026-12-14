@@ -3,7 +3,7 @@
 [![Crates.io](https://img.shields.io/crates/v/radixip-rs.svg)](https://crates.io/crates/radixip-rs)
 [![docs.rs](https://docs.rs/radixip-rs/badge.svg)](https://docs.rs/radixip-rs)
 [![Rust](https://img.shields.io/badge/Rust-1.97.1-orange?logo=rust)](https://www.rust-lang.org/)
-[![Benchmarks](https://github.com/Mwangi-Derrick/radixip/actions/workflows/bench.yml/badge.svg)](https://github.com/Mwangi-Derrick/radixip/actions/workflows/bench.yml)
+[![Benchmarks](https://github.com/resplix/radixip/actions/workflows/bench.yml/badge.svg)](https://github.com/resplix/radixip/actions/workflows/bench.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 **radixip-rs** is a high-performance, lock-free IP subnet matching engine with three configurable tree implementations: uncompressed binary trie, compressed Patricia/radix tree, and Adaptive Radix Tree (ART). It supports IPv4 and IPv6, zero-alloc lookups in ART, and optional Redis-based distributed synchronization.
@@ -518,12 +518,12 @@ RadixIP prioritizes safety without sacrificing performance:
 
 ## License
 
-MIT License - See [LICENSE](https://github.com/Mwangi-Derrick/radixip/blob/main/LICENSE) for details.
+MIT License - See [LICENSE](https://github.com/resplix/radixip/blob/main/LICENSE) for details.
 
 ---
 
-Built with ❤️ by [Derrick Mwangi](https://github.com/Mwangi-Derrick) and the team at [Resplix](https://resplix.com/).
+Built with ❤️ by [Derrick Mwangi](https://github.com/resplix) and the team at [Resplix](https://resplix.com/).
 
 **High-performance IP subnet matching for modern infrastructure.**
 
-⭐ Star us on [GitHub](https://github.com/Mwangi-Derrick/radixip) if you find this crate useful!
+⭐ Star us on [GitHub](https://github.com/resplix/radixip) if you find this crate useful!

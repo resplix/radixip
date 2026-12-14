@@ -26,9 +26,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage    = "https://github.com/Mwangi-Derrick/radixip"
-Repository  = "https://github.com/Mwangi-Derrick/radixip"
-"Bug Tracker" = "https://github.com/Mwangi-Derrick/radixip/issues"
+Homepage    = "https://github.com/resplix/radixip"
+Repository  = "https://github.com/resplix/radixip"
+"Bug Tracker" = "https://github.com/resplix/radixip/issues"
 
 [tool.maturin]
 # The Rust package that builds the PyO3 extension

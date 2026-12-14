@@ -1,7 +1,7 @@
-github.com/Mwangi-Derrick/radixip/lib/go/config v0.0.0-20261212101900-f72ba70aa1b0 h1:+TMcIg8J+f+J4xlIor1FJj8KpBPUS0aqZQxuoDkzNIQ=
-github.com/Mwangi-Derrick/radixip/lib/go/config v0.0.0-20261212101900-f72ba70aa1b0/go.mod h1:il39fN7qUBXabIrbHvoPjgecYUFbf2mAyJCbJyc2VuM=
-github.com/Mwangi-Derrick/radixip/lib/go/engine v0.0.0-20261212101900-f72ba70aa1b0 h1:cNBLsC6xuWwrWeo7ku5F3LEF6psWYIZBW9OhOQS5jCE=
-github.com/Mwangi-Derrick/radixip/lib/go/engine v0.0.0-20261212101900-f72ba70aa1b0/go.mod h1:BAub0R0OuSz56B2C1IdOJ0G+omQPPeLOgPA3BkQBDf8=
+github.com/resplix/radixip/lib/go/config v0.0.0-20261212101900-f72ba70aa1b0 h1:+TMcIg8J+f+J4xlIor1FJj8KpBPUS0aqZQxuoDkzNIQ=
+github.com/resplix/radixip/lib/go/config v0.0.0-20261212101900-f72ba70aa1b0/go.mod h1:il39fN7qUBXabIrbHvoPjgecYUFbf2mAyJCbJyc2VuM=
+github.com/resplix/radixip/lib/go/engine v0.0.0-20261212101900-f72ba70aa1b0 h1:cNBLsC6xuWwrWeo7ku5F3LEF6psWYIZBW9OhOQS5jCE=
+github.com/resplix/radixip/lib/go/engine v0.0.0-20261212101900-f72ba70aa1b0/go.mod h1:BAub0R0OuSz56B2C1IdOJ0G+omQPPeLOgPA3BkQBDf8=
 github.com/bsm/ginkgo/v2 v2.12.0 h1:Ny8MWAHyOepLGlLKYmXG4IEkioBysk6GpaRTLC8zwWs=
 github.com/bsm/ginkgo/v2 v2.12.0/go.mod h1:SwYbGRRDovPVboqFv0tPTcG1sN61LM1Z4ARdbAV9g4c=
 github.com/bsm/gomega v1.27.10 h1:yeMWxP2pV2fG3FgAODIY8EiRE3dy0aeFYt4l7wh6yKA=

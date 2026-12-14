@@ -1,15 +1,15 @@
-module github.com/Mwangi-Derrick/radixip/lib/go/adapters/fiber
+module github.com/resplix/radixip/lib/go/adapters/fiber
 
 go 1.27.2
 
 require (
-	github.com/Mwangi-Derrick/radixip/lib/go/config v0.0.0-20261212101900-f72ba70aa1b0
-	github.com/Mwangi-Derrick/radixip/lib/go/policy v0.0.0-20261212101900-f72ba70aa1b0
+	github.com/resplix/radixip/lib/go/config v0.0.0-20261212101900-f72ba70aa1b0
+	github.com/resplix/radixip/lib/go/policy v0.0.0-20261212101900-f72ba70aa1b0
 	github.com/gofiber/fiber/v2 v2.52.15
 )
 
 require (
-	github.com/Mwangi-Derrick/radixip/lib/go/engine v0.0.0-20261212101900-f72ba70aa1b0 // indirect
+	github.com/resplix/radixip/lib/go/engine v0.0.0-20261212101900-f72ba70aa1b0 // indirect
 	github.com/andybalholm/brotli v1.1.0 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/fsnotify/fsnotify v1.9.0 // indirect

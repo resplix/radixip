@@ -16,7 +16,7 @@ import (
 	"net"
 	"net/http"
 
-	"github.com/Mwangi-Derrick/radixip/lib/go/policy"
+	"github.com/resplix/radixip/lib/go/policy"
 )
 
 // Engine is the minimal interface RadixIP exposes for blocklist lookups.

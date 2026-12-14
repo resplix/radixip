@@ -1,7 +1,7 @@
 package radixipchi
 
 import (
-	nethttp "github.com/Mwangi-Derrick/radixip/lib/go/adapters/net_http"
+	nethttp "github.com/resplix/radixip/lib/go/adapters/net_http"
 )
 
 // NewFromYAML creates a hot-reloading handler from a YAML config file.

@@ -5,7 +5,7 @@ Hot-reloading unary and stream interceptors for [gRPC-Go](https://grpc.io/docs/l
 ## Install
 
 ```bash
-go get github.com/Mwangi-Derrick/radixip/lib/go/adapters/grpc-interceptor
+go get github.com/resplix/radixip/lib/go/adapters/grpc-interceptor
 ```
 
 ## Usage

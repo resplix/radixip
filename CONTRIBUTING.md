@@ -24,7 +24,7 @@ Ensure you have the required toolchains installed for both ecosystems:
 ### 1. Clone & Initialize Dataset
 
 ```bash
-git clone https://github.com/Mwangi-Derrick/radixip.git
+git clone https://github.com/resplix/radixip.git
 cd radixip
 
 # Populate the local high-entropy evaluation matrix

@@ -54,12 +54,12 @@ All built-in adapters use the same policy result:
 ### Go
 | Framework | Import path |
 |---|---|
-| Chi | `github.com/Mwangi-Derrick/radixip/lib/go/adapters/chi` |
-| net/http | `github.com/Mwangi-Derrick/radixip/lib/go/adapters/net_http` |
-| Gin | `github.com/Mwangi-Derrick/radixip/lib/go/adapters/gin` |
-| Echo | `github.com/Mwangi-Derrick/radixip/lib/go/adapters/echo` |
-| Fiber | `github.com/Mwangi-Derrick/radixip/lib/go/adapters/fiber` |
-| gRPC | `github.com/Mwangi-Derrick/radixip/lib/go/adapters/grpc-interceptor` |
+| Chi | `github.com/resplix/radixip/lib/go/adapters/chi` |
+| net/http | `github.com/resplix/radixip/lib/go/adapters/net_http` |
+| Gin | `github.com/resplix/radixip/lib/go/adapters/gin` |
+| Echo | `github.com/resplix/radixip/lib/go/adapters/echo` |
+| Fiber | `github.com/resplix/radixip/lib/go/adapters/fiber` |
+| gRPC | `github.com/resplix/radixip/lib/go/adapters/grpc-interceptor` |
 
 ### Rust
 | Crate | Description |
@@ -217,8 +217,8 @@ import (
     chimw "github.com/go-chi/chi/v5/middleware"
     "github.com/go-chi/chi/v5"
 
-    radixipchi "github.com/Mwangi-Derrick/radixip/lib/go/adapters/chi"
-    radixip_engine "github.com/Mwangi-Derrick/radixip/lib/go/engine"
+    radixipchi "github.com/resplix/radixip/lib/go/adapters/chi"
+    radixip_engine "github.com/resplix/radixip/lib/go/engine"
     "net"
 )
 
@@ -296,8 +296,8 @@ import (
     "log"
     "net/http"
 
-    radixipnethttp "github.com/Mwangi-Derrick/radixip/lib/go/adapters/net_http"
-    radixip_engine "github.com/Mwangi-Derrick/radixip/lib/go/engine"
+    radixipnethttp "github.com/resplix/radixip/lib/go/adapters/net_http"
+    radixip_engine "github.com/resplix/radixip/lib/go/engine"
     "net"
 )
 
@@ -373,8 +373,8 @@ import (
     "log"
 
     "github.com/gin-gonic/gin"
-    radixipgin "github.com/Mwangi-Derrick/radixip/lib/go/adapters/gin"
-    radixip_engine "github.com/Mwangi-Derrick/radixip/lib/go/engine"
+    radixipgin "github.com/resplix/radixip/lib/go/adapters/gin"
+    radixip_engine "github.com/resplix/radixip/lib/go/engine"
     "net"
 )
 
@@ -422,7 +422,7 @@ func main() {
 
 ```go
 import (
-    radixipecho "github.com/Mwangi-Derrick/radixip/lib/go/adapters/echo"
+    radixipecho "github.com/resplix/radixip/lib/go/adapters/echo"
     "github.com/labstack/echo/v4"
 )
 
@@ -445,7 +445,7 @@ e.Start(":8080")
 
 ```go
 import (
-    radixipfiber "github.com/Mwangi-Derrick/radixip/lib/go/adapters/fiber"
+    radixipfiber "github.com/resplix/radixip/lib/go/adapters/fiber"
     "github.com/gofiber/fiber/v2"
 )
 
@@ -471,7 +471,7 @@ import (
     "net"
     "log"
     "google.golang.org/grpc"
-    radixipgrpc "github.com/Mwangi-Derrick/radixip/lib/go/adapters/grpc-interceptor"
+    radixipgrpc "github.com/resplix/radixip/lib/go/adapters/grpc-interceptor"
 )
 
 func main() {

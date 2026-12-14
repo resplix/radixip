@@ -39,7 +39,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Mwangi-Derrick/radixip.git"
+    "url": "git+https://github.com/resplix/radixip.git"
   },
   "devDependencies": {
     "@napi-rs/cli": "^3.8.6"

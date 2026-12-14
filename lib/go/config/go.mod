@@ -1,4 +1,4 @@
-module github.com/Mwangi-Derrick/radixip/lib/go/config
+module github.com/resplix/radixip/lib/go/config
 
 go 1.27.2
 

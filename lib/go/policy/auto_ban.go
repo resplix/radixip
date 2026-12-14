@@ -14,8 +14,8 @@ import (
 	"sync"
 	"time"
 
-	config "github.com/Mwangi-Derrick/radixip/lib/go/config"
-	engine "github.com/Mwangi-Derrick/radixip/lib/go/engine"
+	config "github.com/resplix/radixip/lib/go/config"
+	engine "github.com/resplix/radixip/lib/go/engine"
 )
 
 // BanEngine is the subset of the RadixIP Engine required by the AutoBanTracker.

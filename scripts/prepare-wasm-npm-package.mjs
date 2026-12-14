@@ -16,9 +16,9 @@ manifest.description = 'RadixIP compressed trie compiled to WebAssembly for brow
 manifest.license = 'MIT';
 manifest.repository = {
   type: 'git',
-  url: 'git+https://github.com/Mwangi-Derrick/radixip.git',
+  url: 'git+https://github.com/resplix/radixip.git',
 };
-manifest.homepage = 'https://github.com/Mwangi-Derrick/radixip#readme';
+manifest.homepage = 'https://github.com/resplix/radixip#readme';
 manifest.main = 'radixip_playground.js';
 manifest.module = 'radixip_playground.js';
 manifest.exports = { '.': { import: './radixip_playground.js' } };

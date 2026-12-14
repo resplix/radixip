@@ -14,7 +14,7 @@ import (
 	"sigs.k8s.io/controller-runtime/pkg/client/fake"
 	"sigs.k8s.io/controller-runtime/pkg/log/zap"
 
-	radixipv1alpha1 "github.com/Mwangi-Derrick/radixip/deploy/operator/api/v1alpha1"
+	radixipv1alpha1 "github.com/resplix/radixip/deploy/operator/api/v1alpha1"
 )
 
 func newTestScheme(t *testing.T) *runtime.Scheme {

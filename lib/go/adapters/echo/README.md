@@ -5,7 +5,7 @@ RadixIP middleware for [Echo](https://echo.labstack.com/), with blocklist checks
 ## Install
 
 ```bash
-go get github.com/Mwangi-Derrick/radixip/lib/go/adapters/echo
+go get github.com/resplix/radixip/lib/go/adapters/echo
 ```
 
 ## Hot-reloaded configuration

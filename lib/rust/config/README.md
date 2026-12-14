@@ -1,6 +1,6 @@
 # radixip-config
 
-Configuration types and hot-reload loader for [RadixIP](https://github.com/Mwangi-Derrick/radixip) middleware.
+Configuration types and hot-reload loader for [RadixIP](https://github.com/resplix/radixip) middleware.
 
 ## Usage
 

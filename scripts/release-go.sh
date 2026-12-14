@@ -12,7 +12,7 @@ case "$MODULE_DIR" in
 esac
 
 export GOWORK=off
-module="github.com/Mwangi-Derrick/radixip/$MODULE_DIR"
+module="github.com/resplix/radixip/$MODULE_DIR"
 actual="$(go -C "$MODULE_DIR" list -m -f '{{.Path}}')"
 if [[ "$actual" != "$module" ]]; then
   echo "Expected module $module, found $actual" >&2

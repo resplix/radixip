@@ -23,7 +23,7 @@
 package radixipchi
 
 import (
-	nethttp "github.com/Mwangi-Derrick/radixip/lib/go/adapters/net_http"
+	nethttp "github.com/resplix/radixip/lib/go/adapters/net_http"
 )
 
 // Engine is re-exported for convenience so callers need only one import.

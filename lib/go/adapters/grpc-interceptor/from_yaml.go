@@ -18,8 +18,8 @@ import (
 	"net"
 	"sync/atomic"
 
-	"github.com/Mwangi-Derrick/radixip/lib/go/config"
-	"github.com/Mwangi-Derrick/radixip/lib/go/policy"
+	"github.com/resplix/radixip/lib/go/config"
+	"github.com/resplix/radixip/lib/go/policy"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/metadata"

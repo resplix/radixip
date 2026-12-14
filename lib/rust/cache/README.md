@@ -1,6 +1,6 @@
 # radixip_cache
 
-Shared caching and Redis synchronization primitives for [RadixIP](https://github.com/Mwangi-Derrick/radixip).
+Shared caching and Redis synchronization primitives for [RadixIP](https://github.com/resplix/radixip).
 
 ## Usage
 

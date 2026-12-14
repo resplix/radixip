@@ -1,4 +1,4 @@
-module github.com/Mwangi-Derrick/radixip/lib/go/engine
+module github.com/resplix/radixip/lib/go/engine
 
 go 1.27.2
 

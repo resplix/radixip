@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Mwangi-Derrick/radixip/lib/go/config"
+	"github.com/resplix/radixip/lib/go/config"
 )
 
 func TestRedisQuotaParity(t *testing.T) {

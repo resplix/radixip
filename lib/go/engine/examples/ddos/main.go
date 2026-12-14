@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	radixip "github.com/Mwangi-Derrick/radixip/lib/go/engine"
+	radixip "github.com/resplix/radixip/lib/go/engine"
 )
 
 // Global threshold config for the DDoS protection engine

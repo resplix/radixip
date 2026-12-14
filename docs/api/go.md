@@ -1,9 +1,9 @@
 # Go API
 
-The module path is `github.com/Mwangi-Derrick/radixip/lib/go/engine`. The package name is `radixip`. To fetch the engine from the current source branch, run the following from your Go module. Go records the resolved version in `go.mod`.
+The module path is `github.com/resplix/radixip/lib/go/engine`. The package name is `radixip`. To fetch the engine from the current source branch, run the following from your Go module. Go records the resolved version in `go.mod`.
 
 ```sh
-go get github.com/Mwangi-Derrick/radixip/lib/go/engine@main
+go get github.com/resplix/radixip/lib/go/engine@main
 ```
 
 ## Prefix lookup
@@ -17,7 +17,7 @@ import (
     "fmt"
     "net"
 
-    radixip "github.com/Mwangi-Derrick/radixip/lib/go/engine"
+    radixip "github.com/resplix/radixip/lib/go/engine"
 )
 
 func main() {

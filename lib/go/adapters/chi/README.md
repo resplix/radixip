@@ -7,7 +7,7 @@ chi is built directly on `net/http`, so this package is a thin re-export of the 
 ## Install
 
 ```bash
-go get github.com/Mwangi-Derrick/radixip/lib/go/adapters/chi
+go get github.com/resplix/radixip/lib/go/adapters/chi
 ```
 
 ## Hot-reloaded configuration

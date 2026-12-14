@@ -1,4 +1,4 @@
-module github.com/Mwangi-Derrick/radixip/proto/radixip
+module github.com/resplix/radixip/proto/radixip
 
 go 1.27.2
 

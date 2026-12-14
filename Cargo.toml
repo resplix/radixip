@@ -22,11 +22,11 @@ members = [
 [workspace.package]
 version = "0.1.0"
 edition = "2021"
-authors = ["Derrick Mwangi <derrick@resplix.com>"]
+authors = ["Radixip contributors <engineers@resplix.com>"]
 license = "MIT"
-repository = "https://github.com/Mwangi-Derrick/radixip"
-homepage = "https://github.com/Mwangi-Derrick/radixip"
-documentation = "https://github.com/Mwangi-Derrick/radixip/docs"
+repository = "https://github.com/resplix/radixip"
+homepage = "https://github.com/resplix/radixip"
+documentation = "https://github.com/resplix/radixip/docs"
 readme = "README.md"
 keywords = ["radix", "ip", "subnet", "networking", "routing"]
 categories = ["network-programming", "caching", "data-structures"]

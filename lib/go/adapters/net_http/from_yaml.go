@@ -18,8 +18,8 @@ import (
 	"net/http"
 	"sync/atomic"
 
-	"github.com/Mwangi-Derrick/radixip/lib/go/config"
-	"github.com/Mwangi-Derrick/radixip/lib/go/policy"
+	"github.com/resplix/radixip/lib/go/config"
+	"github.com/resplix/radixip/lib/go/policy"
 )
 
 // yamlState bundles a config snapshot with the limiter derived from it.

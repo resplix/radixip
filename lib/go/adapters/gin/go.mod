@@ -1,15 +1,15 @@
-module github.com/Mwangi-Derrick/radixip/lib/go/adapters/gin
+module github.com/resplix/radixip/lib/go/adapters/gin
 
 go 1.27.2
 
 require (
-	github.com/Mwangi-Derrick/radixip/lib/go/config v0.0.0-20261212101900-f72ba70aa1b0
-	github.com/Mwangi-Derrick/radixip/lib/go/policy v0.0.0-20261212101900-f72ba70aa1b0
+	github.com/resplix/radixip/lib/go/config v0.0.0-20261212101900-f72ba70aa1b0
+	github.com/resplix/radixip/lib/go/policy v0.0.0-20261212101900-f72ba70aa1b0
 	github.com/gin-gonic/gin v1.12.0
 )
 
 require (
-	github.com/Mwangi-Derrick/radixip/lib/go/engine v0.0.0-20261212101900-f72ba70aa1b0 // indirect
+	github.com/resplix/radixip/lib/go/engine v0.0.0-20261212101900-f72ba70aa1b0 // indirect
 	github.com/bytedance/gopkg v0.1.3 // indirect
 	github.com/bytedance/sonic v1.15.0 // indirect
 	github.com/bytedance/sonic/loader v0.5.0 // indirect

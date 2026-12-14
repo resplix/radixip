@@ -1,11 +1,11 @@
 # RadixIP
 
-[![Go Reference](https://img.shields.io/badge/Go-1.27.2-00ADD8?logo=go)](https://github.com/Mwangi-Derrick/radixip)
-[![Rust](https://img.shields.io/badge/Rust-1.100.0-orange?logo=rust)](https://github.com/Mwangi-Derrick/radixip)
-[![CI](https://github.com/Mwangi-Derrick/radixip/actions/workflows/benchmarks.yml/badge.svg)](https://github.com/Mwangi-Derrick/radixip/actions/workflows/benchmarks.yml/badge.svg)
-![Load Tests](https://github.com/Mwangi-Derrick/radixip/actions/workflows/load-test.yml/badge.svg)
+[![Go Reference](https://img.shields.io/badge/Go-1.27.2-00ADD8?logo=go)](https://github.com/resplix/radixip)
+[![Rust](https://img.shields.io/badge/Rust-1.100.0-orange?logo=rust)](https://github.com/resplix/radixip)
+[![CI](https://github.com/resplix/radixip/actions/workflows/benchmarks.yml/badge.svg)](https://github.com/resplix/radixip/actions/workflows/benchmarks.yml/badge.svg)
+![Load Tests](https://github.com/resplix/radixip/actions/workflows/load-test.yml/badge.svg)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Go Report Card](https://goreportcard.com/badge/github.com/Mwangi-Derrick/radixip)](https://goreportcard.com/report/github.com/Mwangi-Derrick/radixip)
+[![Go Report Card](https://goreportcard.com/badge/github.com/resplix/radixip)](https://goreportcard.com/report/github.com/resplix/radixip)
 
 > **High-performance IP subnet routing, rate limiting, and infrastructure protection.**
 > Nanosecond memory lookups at Layer 7 paired with line-rate eBPF/XDP packet drops at Layer 2/3.
@@ -498,13 +498,13 @@ The fastest structure is not the same as the most general-purpose structure for 
 - SIMD-backed Node16 acceleration in the Go path
 - zero-allocation Go ART lookups
 
-**Audit the raw benchmark logs**: [Download from CI artifacts](https://github.com/Mwangi-Derrick/radixip/actions)
+**Audit the raw benchmark logs**: [Download from CI artifacts](https://github.com/resplix/radixip/actions)
 
 ## 🚀 Getting Started
 
 ### Clone the repository
 ```bash
-git clone https://github.com/Mwangi-Derrick/radixip.git
+git clone https://github.com/resplix/radixip.git
 cd radixip
 
 ```
@@ -529,7 +529,7 @@ cargo bench --bench lookup_bench -- --output-format bencher
 import (
     "net"
 
-    radixip "github.com/Mwangi-Derrick/radixip/lib/go/engine"
+    radixip "github.com/resplix/radixip/lib/go/engine"
 )
 
 func main() {
@@ -581,7 +581,7 @@ radix_engine_free(engine);
 
 ### Go
 ```bash
-go get github.com/Mwangi-Derrick/radixip/lib/go/engine
+go get github.com/resplix/radixip/lib/go/engine
 ```
 ### Rust
 ```rust
@@ -594,7 +594,7 @@ radixip-rs = "0.1.0"
 
 ## Download pre-built shared library
 ```curl
-curl -LO https://github.com/Mwangi-Derrick/radixip/releases/latest/download/libradixip.so
+curl -LO https://github.com/resplix/radixip/releases/latest/download/libradixip.so
 ```
 
 
@@ -608,7 +608,7 @@ Every commit to `main` triggers our continuous benchmarking pipeline:
 4. **Upload** raw performance logs as artifacts
 5. **Fail** if performance regresses beyond 5%
 
-**View results**: [GitHub Actions tab](https://github.com/Mwangi-Derrick/radixip/actions)
+**View results**: [GitHub Actions tab](https://github.com/resplix/radixip/actions)
 
 **Download artifacts**: Raw benchmark logs available for auditing.
 
@@ -795,7 +795,7 @@ We welcome contributions! Here's how to get started:
 - Keep performance as the #1 priority
 
 ## 📄Distribution Registries
-Primary Source Engine: [github.com/Mwangi-Derrick/radixip](https://github.com/Mwangi-Derrick/radixip)
+Primary Source Engine: [github.com/resplix/radixip](https://github.com/resplix/radixip)
 
 Infrastructure Target Mirror: [github.com/resplix/radixip](https://github.com/resplix/radixip)
 

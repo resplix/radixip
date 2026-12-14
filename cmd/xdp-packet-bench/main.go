@@ -14,7 +14,7 @@ import (
 	"sync"
 	"time"
 
-	radixipxdp "github.com/Mwangi-Derrick/radixip/lib/go/xdp"
+	radixipxdp "github.com/resplix/radixip/lib/go/xdp"
 )
 
 func main() {

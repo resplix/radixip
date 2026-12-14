@@ -13,8 +13,8 @@ import (
 	"log"
 	"sync/atomic"
 
-	"github.com/Mwangi-Derrick/radixip/lib/go/config"
-	"github.com/Mwangi-Derrick/radixip/lib/go/policy"
+	"github.com/resplix/radixip/lib/go/config"
+	"github.com/resplix/radixip/lib/go/policy"
 	"github.com/labstack/echo/v4"
 )
 

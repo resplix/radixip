@@ -3,9 +3,9 @@ module testapp
 go 1.27.2
 
 require (
-	github.com/Mwangi-Derrick/radixip/lib/go/adapters/gin v0.0.0-00010101000000-000000000000
-	github.com/Mwangi-Derrick/radixip/lib/go/engine v0.0.0-00010101000000-000000000000
-	github.com/Mwangi-Derrick/radixip/lib/go/policy v0.0.0-20260829024908-ab53302c83c8
+	github.com/resplix/radixip/lib/go/adapters/gin v0.0.0-00010101000000-000000000000
+	github.com/resplix/radixip/lib/go/engine v0.0.0-00010101000000-000000000000
+	github.com/resplix/radixip/lib/go/policy v0.0.0-20260829024908-ab53302c83c8
 	github.com/gin-gonic/gin v1.12.0
 )
 
@@ -45,7 +45,7 @@ require (
 )
 
 replace (
-	github.com/Mwangi-Derrick/radixip/lib/go/adapters/gin => ../../lib/go/adapters/gin
-	github.com/Mwangi-Derrick/radixip/lib/go/engine => ../../lib/go/engine
-	github.com/Mwangi-Derrick/radixip/lib/go/policy => ../../lib/go/policy
+	github.com/resplix/radixip/lib/go/adapters/gin => ../../lib/go/adapters/gin
+	github.com/resplix/radixip/lib/go/engine => ../../lib/go/engine
+	github.com/resplix/radixip/lib/go/policy => ../../lib/go/policy
 )

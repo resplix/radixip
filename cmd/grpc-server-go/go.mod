@@ -3,18 +3,18 @@ module radixip-server
 go 1.27.2
 
 require (
-	github.com/Mwangi-Derrick/radixip/lib/go/adapters/grpc-interceptor v0.0.0-00010101000000-000000000000
-	github.com/Mwangi-Derrick/radixip/lib/go/config v0.0.0-00010101000000-000000000000
-	github.com/Mwangi-Derrick/radixip/lib/go/engine v0.0.0-00010101000000-000000000000
-	github.com/Mwangi-Derrick/radixip/lib/go/xdp v0.0.0-00010101000000-000000000000
-	github.com/Mwangi-Derrick/radixip/proto/radixip v0.0.0-00010101000000-000000000000
+	github.com/resplix/radixip/lib/go/adapters/grpc-interceptor v0.0.0-00010101000000-000000000000
+	github.com/resplix/radixip/lib/go/config v0.0.0-00010101000000-000000000000
+	github.com/resplix/radixip/lib/go/engine v0.0.0-00010101000000-000000000000
+	github.com/resplix/radixip/lib/go/xdp v0.0.0-00010101000000-000000000000
+	github.com/resplix/radixip/proto/radixip v0.0.0-00010101000000-000000000000
 	github.com/prometheus/client_golang v1.24.0
 	github.com/redis/go-redis/v9 v9.23.0
 	google.golang.org/grpc v1.83.2
 )
 
 require (
-	github.com/Mwangi-Derrick/radixip/lib/go/policy v0.0.0-20260829024908-ab53302c83c8 // indirect
+	github.com/resplix/radixip/lib/go/policy v0.0.0-20260829024908-ab53302c83c8 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/cilium/ebpf v0.22.0 // indirect
@@ -33,14 +33,14 @@ require (
 )
 
 // Point to local paths
-replace github.com/Mwangi-Derrick/radixip/lib/go/adapters/grpc-interceptor => ../../lib/go/adapters/grpc-interceptor
+replace github.com/resplix/radixip/lib/go/adapters/grpc-interceptor => ../../lib/go/adapters/grpc-interceptor
 
-replace github.com/Mwangi-Derrick/radixip/lib/go/config => ../../lib/go/config
+replace github.com/resplix/radixip/lib/go/config => ../../lib/go/config
 
-replace github.com/Mwangi-Derrick/radixip/lib/go/policy => ../../lib/go/policy
+replace github.com/resplix/radixip/lib/go/policy => ../../lib/go/policy
 
-replace github.com/Mwangi-Derrick/radixip/lib/go/engine => ../../lib/go/engine
+replace github.com/resplix/radixip/lib/go/engine => ../../lib/go/engine
 
-replace github.com/Mwangi-Derrick/radixip/lib/go/xdp => ../../lib/go/xdp
+replace github.com/resplix/radixip/lib/go/xdp => ../../lib/go/xdp
 
-replace github.com/Mwangi-Derrick/radixip/proto/radixip => ../../proto/radixip
+replace github.com/resplix/radixip/proto/radixip => ../../proto/radixip

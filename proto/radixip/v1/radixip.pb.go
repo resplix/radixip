@@ -778,7 +778,7 @@ const file_radixip_proto_rawDesc = "" +
 	"\bContains\x12\x1b.radixip.v1.ContainsRequest\x1a\x1c.radixip.v1.ContainsResponse\x12<\n" +
 	"\x05Clear\x12\x18.radixip.v1.ClearRequest\x1a\x19.radixip.v1.ClearResponse\x12?\n" +
 	"\bGetStats\x12\x18.radixip.v1.StatsRequest\x1a\x19.radixip.v1.StatsResponse\x12M\n" +
-	"\fStreamInsert\x12\x19.radixip.v1.InsertRequest\x1a .radixip.v1.StreamInsertResponse(\x01B>Z<github.com/Mwangi-Derrick/radixip/proto/radixip/v1;radixipv1b\x06proto3"
+	"\fStreamInsert\x12\x19.radixip.v1.InsertRequest\x1a .radixip.v1.StreamInsertResponse(\x01B>Z<github.com/resplix/radixip/proto/radixip/v1;radixipv1b\x06proto3"
 
 var (
 	file_radixip_proto_rawDescOnce sync.Once

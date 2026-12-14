@@ -5,7 +5,7 @@ RadixIP middleware for [Fiber](https://gofiber.io/), with blocklist checks, conf
 ## Install
 
 ```bash
-go get github.com/Mwangi-Derrick/radixip/lib/go/adapters/fiber
+go get github.com/resplix/radixip/lib/go/adapters/fiber
 ```
 
 ## Hot-reloaded configuration

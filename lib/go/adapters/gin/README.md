@@ -5,7 +5,7 @@ RadixIP middleware for [Gin](https://github.com/gin-gonic/gin), with blocklist c
 ## Install
 
 ```bash
-go get github.com/Mwangi-Derrick/radixip/lib/go/adapters/gin
+go get github.com/resplix/radixip/lib/go/adapters/gin
 ```
 
 ## Hot-reloaded configuration

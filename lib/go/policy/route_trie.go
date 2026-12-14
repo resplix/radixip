@@ -4,8 +4,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Mwangi-Derrick/radixip/lib/go/config"
-	"github.com/Mwangi-Derrick/radixip/lib/go/policy/ratelimit"
+	"github.com/resplix/radixip/lib/go/config"
+	"github.com/resplix/radixip/lib/go/policy/ratelimit"
 )
 
 type routeBinding struct {

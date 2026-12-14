@@ -4,33 +4,33 @@ go 1.27.2
 
 // Point to local paths
 
-replace github.com/Mwangi-Derrick/radixip/lib/go/adapters/gin => ../../lib/go/adapters/gin
+replace github.com/resplix/radixip/lib/go/adapters/gin => ../../lib/go/adapters/gin
 
-replace github.com/Mwangi-Derrick/radixip/lib/go/adapters/echo => ../../lib/go/adapters/echo
+replace github.com/resplix/radixip/lib/go/adapters/echo => ../../lib/go/adapters/echo
 
-replace github.com/Mwangi-Derrick/radixip/lib/go/adapters/fiber => ../../lib/go/adapters/fiber
+replace github.com/resplix/radixip/lib/go/adapters/fiber => ../../lib/go/adapters/fiber
 
-replace github.com/Mwangi-Derrick/radixip/lib/go/adapters/grpc-interceptor => ../../lib/go/adapters/grpc-interceptor
+replace github.com/resplix/radixip/lib/go/adapters/grpc-interceptor => ../../lib/go/adapters/grpc-interceptor
 
-replace github.com/Mwangi-Derrick/radixip/lib/go/adapters/chi => ../../lib/go/adapters/chi
+replace github.com/resplix/radixip/lib/go/adapters/chi => ../../lib/go/adapters/chi
 
-replace github.com/Mwangi-Derrick/radixip/lib/go/adapters/net_http => ../../lib/go/adapters/net_http
+replace github.com/resplix/radixip/lib/go/adapters/net_http => ../../lib/go/adapters/net_http
 
-replace github.com/Mwangi-Derrick/radixip/lib/go/engine => ../../lib/go/engine
+replace github.com/resplix/radixip/lib/go/engine => ../../lib/go/engine
 
-replace github.com/Mwangi-Derrick/radixip/lib/go/config => ../../lib/go/config
+replace github.com/resplix/radixip/lib/go/config => ../../lib/go/config
 
-replace github.com/Mwangi-Derrick/radixip/proto/radixip => ../../proto/radixip
+replace github.com/resplix/radixip/proto/radixip => ../../proto/radixip
 
 require (
-	github.com/Mwangi-Derrick/radixip/lib/go/adapters/chi v0.0.0-00010101000000-000000000000
-	github.com/Mwangi-Derrick/radixip/lib/go/adapters/echo v0.0.0-00010101000000-000000000000
-	github.com/Mwangi-Derrick/radixip/lib/go/adapters/fiber v0.0.0-00010101000000-000000000000
-	github.com/Mwangi-Derrick/radixip/lib/go/adapters/gin v0.0.0-00010101000000-000000000000
-	github.com/Mwangi-Derrick/radixip/lib/go/adapters/grpc-interceptor v0.0.0-00010101000000-000000000000
-	github.com/Mwangi-Derrick/radixip/lib/go/adapters/net_http v0.0.0-00010101000000-000000000000
-	github.com/Mwangi-Derrick/radixip/lib/go/engine v0.0.0-20260909000955-faa0c37ce016
-	github.com/Mwangi-Derrick/radixip/proto/radixip v0.0.0-00010101000000-000000000000
+	github.com/resplix/radixip/lib/go/adapters/chi v0.0.0-00010101000000-000000000000
+	github.com/resplix/radixip/lib/go/adapters/echo v0.0.0-00010101000000-000000000000
+	github.com/resplix/radixip/lib/go/adapters/fiber v0.0.0-00010101000000-000000000000
+	github.com/resplix/radixip/lib/go/adapters/gin v0.0.0-00010101000000-000000000000
+	github.com/resplix/radixip/lib/go/adapters/grpc-interceptor v0.0.0-00010101000000-000000000000
+	github.com/resplix/radixip/lib/go/adapters/net_http v0.0.0-00010101000000-000000000000
+	github.com/resplix/radixip/lib/go/engine v0.0.0-20260909000955-faa0c37ce016
+	github.com/resplix/radixip/proto/radixip v0.0.0-00010101000000-000000000000
 	github.com/gin-gonic/gin v1.12.0
 	github.com/go-chi/chi/v5 v5.3.2
 	github.com/gofiber/fiber/v2 v2.52.15
@@ -39,8 +39,8 @@ require (
 )
 
 require (
-	github.com/Mwangi-Derrick/radixip/lib/go/config v0.0.0-00010101000000-000000000000 // indirect
-	github.com/Mwangi-Derrick/radixip/lib/go/policy v0.0.0-20260829024908-ab53302c83c8 // indirect
+	github.com/resplix/radixip/lib/go/config v0.0.0-00010101000000-000000000000 // indirect
+	github.com/resplix/radixip/lib/go/policy v0.0.0-20260829024908-ab53302c83c8 // indirect
 	github.com/andybalholm/brotli v1.1.0 // indirect
 	github.com/bytedance/gopkg v0.1.3 // indirect
 	github.com/bytedance/sonic v1.15.0 // indirect

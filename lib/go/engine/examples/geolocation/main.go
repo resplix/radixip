@@ -7,7 +7,7 @@ import (
 	"net"
 	"time"
 
-	radixip "github.com/Mwangi-Derrick/radixip/lib/go/engine"
+	radixip "github.com/resplix/radixip/lib/go/engine"
 )
 
 func main() {

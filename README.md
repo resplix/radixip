@@ -8,7 +8,7 @@ Install the Rust engine or the Go module:
 
 ```sh
 cargo add radixip_rs
-go get github.com/Mwangi-Derrick/radixip/lib/go/engine
+go get github.com/resplix/radixip/lib/go/engine
 ```
 
 For HTTP applications, start with the [middleware guide](docs/middleware.md). For a gRPC deployment, use the [configuration guide](docs/configuration.md) and [Redis quota guide](docs/guides/redis-quota.md).

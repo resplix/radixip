@@ -1,6 +1,6 @@
 # C ABI
 
-The [C and C++ 1.3.1 release](https://github.com/Mwangi-Derrick/radixip/releases/tag/c-lib-v1.3.1) provides two independent shared libraries.
+The [C and C++ 1.3.1 release](https://github.com/resplix/radixip/releases/tag/c-lib-v1.3.1) provides two independent shared libraries.
 
 | Header | Library | Purpose |
 | --- | --- | --- |

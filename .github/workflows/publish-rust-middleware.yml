@@ -82,7 +82,7 @@ jobs:
             echo "Polling crates.io for ${crate} v${version}..."
             while true; do
               http_code=$(curl -s -o /dev/null -w "%{http_code}" \
-                -H "User-Agent: radixip-ci (github.com/Mwangi-Derrick/radixip)" \
+                -H "User-Agent: radixip-ci (github.com/resplix/radixip)" \
                 "${api_url}")
 
               if [ "$http_code" = "200" ]; then

@@ -12,7 +12,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Mwangi-Derrick/radixip/lib/go/config"
+	"github.com/resplix/radixip/lib/go/config"
 	"github.com/redis/go-redis/v9"
 )
 

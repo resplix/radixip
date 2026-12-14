@@ -1,6 +1,6 @@
 # radixip-policy
 
-Policy engine for [RadixIP](https://github.com/Mwangi-Derrick/radixip): IP blocklists, rate limiting, and auto-ban logic.
+Policy engine for [RadixIP](https://github.com/resplix/radixip): IP blocklists, rate limiting, and auto-ban logic.
 
 ## Usage
 
