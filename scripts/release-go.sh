@@ -100,17 +100,15 @@ case "$step" in
     printf 'Go module proxy and consumer checks passed for `%s@%s`.\n' "$module" "$MODULE_VERSION" >> "${GITHUB_STEP_SUMMARY:-/dev/stdout}"
     ;;
   pkgsite)
-    status=0
     while IFS= read -r package; do
       url="https://pkg.go.dev/$module@$MODULE_VERSION${package#"$module"}"
       if retry check_pkgsite "$url"; then
         printf -- '- [%s@%s](%s)\n' "$package" "$MODULE_VERSION" "$url" >> "${GITHUB_STEP_SUMMARY:-/dev/stdout}"
       else
+        echo "::warning::pkg.go.dev has not indexed $package@$MODULE_VERSION yet; the Go proxy and consumer checks passed."
         printf -- '- Awaiting pkg.go.dev indexing for [%s@%s](%s). Rerun this workflow to retry.\n' "$package" "$MODULE_VERSION" "$url" >> "${GITHUB_STEP_SUMMARY:-/dev/stdout}"
-        status=1
       fi
     done < <(public_packages)
-    exit "$status"
     ;;
   *) echo "Unknown release step: $step" >&2; exit 1 ;;
 esac
