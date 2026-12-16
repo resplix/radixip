@@ -3,8 +3,8 @@ module github.com/resplix/radixip/lib/go/policy
 go 1.27.2
 
 require (
-	github.com/resplix/radixip/lib/go/config v0.0.0-20261212101900-f72ba70aa1b0
-	github.com/resplix/radixip/lib/go/engine v0.0.0-20261212101900-f72ba70aa1b0
+	github.com/resplix/radixip/lib/go/config v0.0.0-20261214205936-ba1fd43d5d18
+	github.com/resplix/radixip/lib/go/engine v0.0.0-20261214205936-ba1fd43d5d18
 )
 
 require (

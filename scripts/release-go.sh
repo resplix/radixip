@@ -53,7 +53,7 @@ public_packages() {
 
 case "$step" in
   verify)
-    if rg -q '^replace([[:space:]]|$)|v0\.0\.0-00010101000000-000000000000' "$MODULE_DIR/go.mod"; then
+    if grep -Eq '^replace([[:space:]]|$)|v0\.0\.0-00010101000000-000000000000' "$MODULE_DIR/go.mod"; then
       echo "$MODULE_DIR contains a release-incompatible dependency directive" >&2
       exit 1
     fi
