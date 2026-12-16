@@ -88,7 +88,7 @@ func navHTML(active, root string) string {
 		link(root+"compare/index.html", "Go vs Rust", "compare") +
 		`<span class="spacer"></span>` +
 		`<button class="theme-toggle" onclick="toggleTheme()">🌓 Theme</button>` +
-		fmt.Sprintf(`<a href="%sdev/bench/index.html">Interactive History →</a>`, root) +
+		`<a href="/radixip/">Documentation →</a>` +
 		`</div>`
 }
 

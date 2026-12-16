@@ -8,6 +8,10 @@ It replaces hand-editing `docs/benchmarks/index.html` after every CI run:
 the workflow now runs this tool against the two fresh log files and commits
 the generated site.
 
+GitHub Pages publishes the dashboard at
+<https://resplix.github.io/radixip/benchmarks/> while keeping the repository
+README as the site landing page.
+
 ## What it does
 
 1. **Parses** two log formats:
@@ -53,9 +57,8 @@ docs/benchmarks/
 └── data/summary.json     Raw aggregated stats
 ```
 
-`dev/bench/` (the interactive commit-history charts from
-`benchmark-action/github-action-benchmark`) is left untouched — the nav bar
-on every page links out to it.
+The generated dashboard includes the latest results and
+`data/summary.json` for auditing; it does not maintain history charts.
 
 ## Usage
 

@@ -20,7 +20,7 @@ For HTTP applications, start with the [middleware guide](docs/middleware.md). Fo
 | Configure policies and limits | [Configuration](docs/configuration.md) · [Rate-limiting algorithms](docs/rate-limiting.md) |
 | Integrate a runtime | [Go](docs/api/go.md) · [Rust](docs/api/rust.md) · [Node.js](docs/api/node.md) · [Python](docs/api/python.md) · [C ABI](docs/api/c_api.md) |
 | Understand request flow | [Architecture](ARCHITECTURE.md) · [Redis cache synchronization](docs/guides/redis-cache-sync.md) · [XDP integration](docs/guides/ebpf-xdp-integration.md) |
-| Reproduce numbers | [Benchmark methodology](docs/guides/benchmark-methodology.md) · [Project design and benchmark results](docs/guides/project-overview.md) |
+| Reproduce numbers | [Live benchmark dashboard](https://resplix.github.io/radixip/benchmarks/) · [Benchmark methodology](docs/guides/benchmark-methodology.md) · [Project design and benchmark results](docs/guides/project-overview.md) |
 | Deploy on Kubernetes | [RadixIP operator](deploy/operator/README.md) |
 
 ## Redis HA Failover
